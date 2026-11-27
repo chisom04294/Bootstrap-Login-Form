@@ -1,0 +1,54 @@
+
+
+/* General page design */
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+
+/* Login card */
+.card {
+    width: 100%;
+    max-width: 420px;
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+}
+
+/* Heading */
+h2 {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Input fields */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Login button */
+.btn-primary {
+    background-color: #667eea;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Button hover effect */
+.btn-primary:hover {
+    background-color: #5265c5;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+    .card {
+        padding: 20px !important;
+    }
+}
